@@ -1,0 +1,44 @@
+# Python 관련 제외 파일
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.python-version
+.venv/
+venv/
+ENV/
+env/
+
+# Node.js 관련 제외 파일
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# IDE 및 도구 설정 파일
+.vscode/
+.idea/
+.vs/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# 운영체제(OS) 임시 파일
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# 데이터 분석 데이터 파일 및 산출물 (대용량 파일 제외)
+# yes24/data/ 폴더 내 CSV 데이터
+yes24/data/*.csv
+yes24/data/*.xlsx
+
+# 임시 스크래치 파일
+scratch/
+
+
+.agents
