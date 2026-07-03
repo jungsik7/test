@@ -36,6 +36,7 @@ Desktop.ini
 # yes24/data/ 폴더 내 CSV 데이터
 yes24/data/*.csv
 yes24/data/*.xlsx
+yes24/data/*.pptx
 
 # 임시 스크래치 파일
 scratch/
